@@ -1,0 +1,17 @@
+.source-sans-3-<uniquifier> {
+  font-family: "Source Sans 3", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+body {
+    font-family: "Source Sans 3";
+    display: flex; flex-wrap: wrap; margin: 0px;
+}
+nav  { flex: 1 1 200px; }
+main { flex: 999 1 400px; padding: 1rem; }
+
+ul {
+    list-style-type: disc;
+}
